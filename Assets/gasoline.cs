@@ -16,7 +16,7 @@ public class gasoline : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        gasol.fillAmount -= Input.GetAxis("Horizontal") / 10000f;
+        gasol.fillAmount -= Input.GetAxis("Horizontal") / 5000f;
     }
 
     public void addFuel()
